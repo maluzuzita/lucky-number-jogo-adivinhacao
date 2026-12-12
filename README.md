@@ -75,14 +75,21 @@ A identidade visual foi projetada para transmitir leveza, curiosidade e recompen
 
 **Animação de vitória:** <br>
 ![Gif exibindo a animação de vitória](./asset/animacao-vitoria.gif)
+![Gif exibindo a animação de vitória no tema escuro](./asset/animacao-vitoria-escuro.gif)
 
 **Animação de derrota:** <br>
 ![Gif exibindo a animação de derrota](./asset/animacao-perda.gif)
+![Gif exibindo a animação de derrota no tema escuro](./asset/animacao-perda-escuro.gif)
 
 * **Animações extras:** Além das animações do Clover, a sobreposição do mouse sobre diferentes elementos no jogo realizam microinterações que dão a sensação de um site mais vivo. Alguns exemplos disso são os hovers em botões e a interação do jogador com os botões de dificuldade/tutorial.
 
+* **Animação do Clover:** <br>
+![Gif exibindo a animação do Clover](./asset/clover-estado.gif)
+![Gif exibindo a animação do Clover no tema escuro](./asset/clover-estado-escuro.gif)
+
 **Animação do botão de tutorial:** <br>
 ![Gif exibindo a animação dos botões de dificuldade](./asset/animacao-dificuldade.gif)
+![Gif exibindo a animação dos botões de dificuldade no tema escuro](./asset/animacao-dificuldade-escuro.gif)
 
 * **Responsividade:** Não foi exatamente requerido que o jogo fosse responsivo, mas tentei utilizar @media, clamp() e outras medidas responsivas para treinar a minha capacidade de adaptação à diferentes tipos de tela.
 

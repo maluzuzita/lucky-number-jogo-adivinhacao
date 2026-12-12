@@ -2,6 +2,19 @@
 
 # **Lucky Number**
 
+## Sumário
+* [01. Contexto e desafio](#01-contexto-e-desafio)
+* [02. Demonstração da Interface: Antes de depois](#02-demonstração-da-interface-antes-de-depois)
+  * [INTERFACES ANTIGAS](#interfaces-antigas)
+  * [INTERFACES ATUAIS](#interfaces-atuais)
+  * [MODO ESCURO](#modo-escuro)
+* [03. Direção de arte e decisões de UX](#03-direção-de-arte-e-decisões-de-ux)
+  * [Sistema visual e atmosfera](#sistema-visual-e-atmosfera)
+  * [Escolhas de usabilidade (UX)](#escolhas-de-usabilidade-ux)
+* [04. Arquitetura Front End](#04-arquitetura-front-end)
+* [05. Rodando o projeto localmente](#05-rodando-o-projeto-localmente)
+* [Créditos](#créditos)
+
 ## **Jogo interativo de adivinhação**
 
 > Um trabalho escolar transformado em uma experiência lúdica no navegador que transforma a clássica lógica de adivinhação numérica em um jogo narrativo, guiado pelas reações em tempo real do mascote **Clover**.
@@ -23,7 +36,7 @@ Depois de ter entregado a atividade, revisitei o projeto. Melhorei a interface, 
 
 ### 02. **Demonstração da Interface: Antes de depois**
 
-* **INTERFACES ANTIGAS:**
+#### * **INTERFACES ANTIGAS:**
 
 **Tela para computadores:** <br>
 ![Tela antiga para computadores](./asset/antiga-tela-pc.png)
@@ -34,7 +47,7 @@ Depois de ter entregado a atividade, revisitei o projeto. Melhorei a interface, 
 **Tela para mobile:** <br>
 ![Tela antiga para mobile](./asset/antiga-tela-mobile.png)
 
-* **INTERFACES ATUAIS:**
+#### **INTERFACES ATUAIS:**
 
 **Tela para computadores:** <br>
 ![Tela atual para computadores](./asset/tela-computador.png)
@@ -45,6 +58,7 @@ Depois de ter entregado a atividade, revisitei o projeto. Melhorei a interface, 
 **Tela para mobile:** <br>
 ![Tela atual para mobile](./asset/tela-mobile.png)
 
+#### **MODO ESCURO**
 Além disso, foi implementado um tema escuro que modifica não apenas a aparência do jogo, mas a aparência do Clover também.
 
 **Modo escuro para computadores:** <br>
@@ -136,6 +150,7 @@ cd lucky-number-jogo-adivinhacao
 
 ![Banner do Lucky Number](./asset/lucky-number-banner-escuro.png)
 
+### Créditos
 <div align="center">
  <p>Projetado e desenvolvido por <strong>Maria Luiza</strong> (maluzuzita) · <a href="https://github.com/maluzuzita">GitHub</a></p>
  </div>

@@ -1,6 +1,7 @@
 ![Banner do Lucky Number](./asset/lucky-number-banner.png)
 
 # **Lucky Number**
+
 ## **Jogo interativo de adivinhação**
 
 > Um trabalho escolar transformado em uma experiência lúdica no navegador que transforma a clássica lógica de adivinhação numérica em um jogo narrativo, guiado pelas reações em tempo real do mascote **Clover**.
@@ -132,6 +133,8 @@ cd lucky-number-jogo-adivinhacao
 ```
 
 ---
+
+![Banner do Lucky Number](./asset/lucky-number-banner-escuro.png)
 
 Projetado e desenvolvido por Maria Luiza · <a href="https://github.com/maluzuzita">GitHub</a>
 

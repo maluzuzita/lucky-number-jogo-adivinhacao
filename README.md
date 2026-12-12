@@ -132,7 +132,7 @@ cd lucky-number-jogo-adivinhacao
 # 4. Jogue.
 ```
 
----
+<br>
 
 ![Banner do Lucky Number](./asset/lucky-number-banner-escuro.png)
 

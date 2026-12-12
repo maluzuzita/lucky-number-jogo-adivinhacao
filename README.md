@@ -13,7 +13,6 @@
   * [Escolhas de usabilidade (UX)](#escolhas-de-usabilidade-ux)
 * [04. Arquitetura Front End](#04-arquitetura-front-end)
 * [05. Rodando o projeto localmente](#05-rodando-o-projeto-localmente)
-* [Créditos](#créditos)
 
 ## **Jogo interativo de adivinhação**
 
@@ -152,9 +151,8 @@ cd lucky-number-jogo-adivinhacao
 
 
 <div align="center">
- ### Créditos
  <p>Projetado e desenvolvido por <strong>Maria Luiza</strong> (maluzuzita) · <a href="https://github.com/maluzuzita">GitHub</a></p>
- </div>
+</div>
 
 
 

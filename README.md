@@ -136,7 +136,7 @@ cd lucky-number-jogo-adivinhacao
 
 ![Banner do Lucky Number](./asset/lucky-number-banner-escuro.png)
 
-Projetado e desenvolvido por Maria Luiza · <a href="https://github.com/maluzuzita">GitHub</a>
+<p style="text-align: center;">Projetado e desenvolvido por Maria Luiza · <a href="https://github.com/maluzuzita">GitHub</a></p>
 
 
 

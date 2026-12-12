@@ -7,6 +7,7 @@ const btnMedio = document.querySelector('#btn-medio');
 const btnDificil = document.querySelector('#btn-dificil');
 const btnAbrirTutorial = document.querySelector('#btn-abrir-tutorial');
 const btnFecharTutorial = document.querySelector('#btn-fechar-tutorial');
+const btnTema = document.querySelector('#btn-tema');
 const btnReset = document.querySelector('.btn-reset');
 const btnIniciar = document.querySelector('#btn-iniciar');
 const btnDificuldades = document.querySelectorAll('.botao-dificuldade button');
@@ -20,6 +21,7 @@ const modalResultado = document.querySelector('#modal-resultado');
 const modalResultadoTitulo = document.querySelector('#modal-resultado-titulo');
 const modalResultadoMensagem = document.querySelector('#modal-resultado-mensagem');
 const btnModalOk = document.querySelector('#btn-modal-ok');
+const imagensTitulo = document.querySelectorAll('.mobile-logo, .tituloGame');
 
 // VARIÁVEIS GLOBAIS DO JOGO --------------------
 let numeroSecreto = 0;        // Número que o jogador deve adivinhar
@@ -109,6 +111,38 @@ function getEstadoClover() {
   return 'triste';
 }
 
+function getImagemClover(estado) {
+  const temaEscuro = document.body.dataset.tema === 'escuro';
+  const arquivo = estado === 'serio' && temaEscuro
+    ? 'Clover-serio-ecuro.png'
+    : `Clover-${estado}${temaEscuro ? '-escuro' : ''}.png`;
+
+  return `./img/${arquivo}`;
+}
+
+function aplicarTema(tema) {
+  const temaEscuro = tema === 'escuro';
+  document.body.dataset.tema = temaEscuro ? 'escuro' : 'claro';
+
+  const imagemTitulo = temaEscuro
+    ? './img/tituloGame-escuro.png'
+    : './img/tituloGame.png';
+  imagensTitulo.forEach((imagem) => {
+    imagem.src = imagemTitulo;
+  });
+
+  const estadoClover = cloverImg.alt.replace('Clover ', '');
+  cloverImg.src = getImagemClover(estadoClover);
+
+  btnTema.textContent = temaEscuro ? '☀' : '☾';
+  btnTema.setAttribute('aria-pressed', String(temaEscuro));
+  btnTema.setAttribute(
+    'aria-label',
+    temaEscuro ? 'Ativar tema claro' : 'Ativar tema escuro'
+  );
+  btnTema.title = temaEscuro ? 'Ativar tema claro' : 'Ativar tema escuro';
+}
+
 // Faz o elemento pular várias vezes e ignora animações canceladas por uma nova partida
 function puloMultiplo(elemento, vezes, callback, idAnimacao = idAnimacaoClover) {
   if (idAnimacao !== idAnimacaoClover) return;
@@ -174,7 +208,7 @@ function iniciarMicrointeracao(resultado) {
     puloMultiplo(cloverImg, 2, () => {
       if (idAnimacao !== idAnimacaoClover) return;
 
-      cloverImg.src = './img/Clover-feliz.png';
+      cloverImg.src = getImagemClover('feliz');
       cloverImg.alt = 'Clover feliz';
     }, idAnimacao);
   }, 1500);
@@ -211,22 +245,15 @@ function atualizarPontuacao() {
 // Atualiza o estado emocional do Clover (imagem) baseado na pontuação
 function atualizarEstadoClover() {
   if (!jogoAtivo) {
-    cloverImg.src = './img/Clover-feliz.png';
+    cloverImg.src = getImagemClover('feliz');
     cloverImg.alt = 'Clover feliz';
     return;
   }
 
   const estado = getEstadoClover();
-  let novaImagem = '';
-  if (estado === 'feliz') {
-    novaImagem = './img/Clover-feliz.png';
-  } else if (estado === 'serio') {
-    novaImagem = './img/Clover-serio.png';
-  } else {
-    novaImagem = './img/Clover-triste.png';
-  }
+  const novaImagem = getImagemClover(estado);
 
-  if (cloverImg.src !== novaImagem) {
+  if (cloverImg.getAttribute('src') !== novaImagem) {
     cloverImg.src = novaImagem;
     cloverImg.alt = `Clover ${estado}`;
     cloverImg.classList.add('clover-pulo');
@@ -321,12 +348,12 @@ function terminarJogo(resultado) {
   btnReset.disabled = true;
 
   if (resultado === 'acertou') {
-    cloverImg.src = './img/Clover-feliz.png';
+    cloverImg.src = getImagemClover('feliz');
     cloverImg.alt = 'Clover feliz';
     const msg = mensagensAcerto[Math.floor(Math.random() * mensagensAcerto.length)];
     mensagemClover.textContent = msg.replace('${numeroSecreto}', numeroSecreto).replace('${historico.length}', historico.length);
   } else if (resultado === 'perdeu') {
-    cloverImg.src = './img/Clover-triste.png';
+    cloverImg.src = getImagemClover('triste');
     cloverImg.alt = 'Clover triste';
     const msg = mensagensPerda[Math.floor(Math.random() * mensagensPerda.length)];
     mensagemClover.textContent = msg.replace('${numeroSecreto}', numeroSecreto);
@@ -430,6 +457,11 @@ btnDificil.addEventListener('click', () => {
 // Botões de controle do jogo
 btnChutar.addEventListener('click', verificarChute);
 btnReset.addEventListener('click', resetarJogo);
+btnTema.addEventListener('click', () => {
+  const tema = document.body.dataset.tema === 'escuro' ? 'claro' : 'escuro';
+  localStorage.setItem('lucky-number-theme', tema);
+  aplicarTema(tema);
+});
 btnIniciar.addEventListener('click', () => {
   if (tutorialDialog.matches(':modal')) tutorialDialog.close();
   animarDificuldades();
@@ -458,6 +490,8 @@ modalResultado.addEventListener('close', () => {
 });
 
 // INICIALIZAÇÃO --------------------
+aplicarTema(localStorage.getItem('lucky-number-theme') || 'claro');
+
 window.addEventListener('load', () => {
   inputNumero.disabled = true;
   btnChutar.disabled = true;

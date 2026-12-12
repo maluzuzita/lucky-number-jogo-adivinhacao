@@ -150,8 +150,9 @@ cd lucky-number-jogo-adivinhacao
 
 ![Banner do Lucky Number](./asset/lucky-number-banner-escuro.png)
 
-### Créditos
+
 <div align="center">
+ ### Créditos
  <p>Projetado e desenvolvido por <strong>Maria Luiza</strong> (maluzuzita) · <a href="https://github.com/maluzuzita">GitHub</a></p>
  </div>
 

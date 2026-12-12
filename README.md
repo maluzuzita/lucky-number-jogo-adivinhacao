@@ -83,7 +83,7 @@ A identidade visual foi projetada para transmitir leveza, curiosidade e recompen
 
 * **Animações extras:** Além das animações do Clover, a sobreposição do mouse sobre diferentes elementos no jogo realizam microinterações que dão a sensação de um site mais vivo. Alguns exemplos disso são os hovers em botões e a interação do jogador com os botões de dificuldade/tutorial.
 
-* **Animação do Clover:** <br>
+**Animação do Clover:** <br>
 ![Gif exibindo a animação do Clover](./asset/clover-estado.gif)
 ![Gif exibindo a animação do Clover no tema escuro](./asset/clover-estado-escuro.gif)
 

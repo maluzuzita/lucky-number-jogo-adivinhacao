@@ -24,25 +24,36 @@ Depois de ter entregado a atividade, revisitei o projeto. Melhorei a interface, 
 
 * **INTERFACES ANTIGAS:**
 
-**- Tela para computadores:** <br>
+**Tela para computadores:** <br>
 ![Tela antiga para computadores](./asset/antiga-tela-pc.png)
 
-**- Tela para tablets:** <br>
+**Tela para tablets:** <br>
 ![Tela antiga para tablets](./asset/antiga-tela-tablet.png)
 
-**- Tela para mobile:** <br>
+**Tela para mobile:** <br>
 ![Tela antiga para mobile](./asset/antiga-tela-mobile.png)
 
 * **INTERFACES ATUAIS:**
 
-**- Tela para computadores:** <br>
+**Tela para computadores:** <br>
 ![Tela atual para computadores](./asset/tela-computador.png)
 
-**- Tela para tablets:** <br>
+**Tela para tablets:** <br>
 ![Tela atual para tablets](./asset/tela-tablet.png)
 
-**- Tela para mobile:** <br>
+**Tela para mobile:** <br>
 ![Tela atual para mobile](./asset/tela-mobile.png)
+
+Além disso, foi implementado um tema escuro que modifica não apenas a aparência do jogo, mas a aparência do Clover também.
+
+**Modo escuro para computadores:** <br>
+![Modo escuro para computadores](./asset/tela-escura-computador.png)
+
+**Modo escuro para tablets:** <br>
+![Modo escuro para tablets](./asset/tela-escura-tablet.png)
+
+**Modo escuro para mobile:** <br>
+![Modo escuro para mobile](./asset/tela-escura-mobile.png)
 
 ---
 
@@ -62,15 +73,15 @@ A identidade visual foi projetada para transmitir leveza, curiosidade e recompen
 * **Mascote Clover (Estados dinâmicos):** Atua como indicador visual de progresso e tensão, mudando sua expressão e falas conforme o jogador se aproxima ou se afasta do número secreto para contribuir com a gamificação.
 * **Animações de vitória e derrota:** A fim de jogo, com uma vitória ou não, Clover entrega um feedback e faz animações específicas; para derrotas, apenas reage com 2 pulos; para vitórias, Clover solta confetes e pula 3 vezes em reação.
 
-**- Animação de vitória:** <br>
+**Animação de vitória:** <br>
 ![Gif exibindo a animação de vitória](./asset/animacao-vitoria.gif)
 
-**- Animação de derrota:** <br>
+**Animação de derrota:** <br>
 ![Gif exibindo a animação de derrota](./asset/animacao-perda.gif)
 
 * **Animações extras:** Além das animações do Clover, a sobreposição do mouse sobre diferentes elementos no jogo realizam microinterações que dão a sensação de um site mais vivo. Alguns exemplos disso são os hovers em botões e a interação do jogador com os botões de dificuldade/tutorial.
 
-**- Animação do botão de tutorial:** <br>
+**Animação do botão de tutorial:** <br>
 ![Gif exibindo a animação dos botões de dificuldade](./asset/animacao-dificuldade.gif)
 
 * **Responsividade:** Não foi exatamente requerido que o jogo fosse responsivo, mas tentei utilizar @media, clamp() e outras medidas responsivas para treinar a minha capacidade de adaptação à diferentes tipos de tela.
@@ -93,7 +104,7 @@ Esse projeto surgiu com foco em treinar o domínio em JavaScript puro para traba
   ├── img/                # Ilustrações do mascote Clover e ativos visuais
   ├── css/                # Folhas de estilo e regras de responsividade
   ├── js/                 # Lógica do sorteio, validação e estados do jogo
-  ├── Asset/              # Imagens do site utilizadas no readme
+  ├── asset/              # Imagens do site utilizadas no readme
   └── index.html          # Estrutura principal da aplicação
   ```
 
